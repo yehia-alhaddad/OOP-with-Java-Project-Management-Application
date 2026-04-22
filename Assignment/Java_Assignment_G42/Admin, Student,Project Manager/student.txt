@@ -1,0 +1,18 @@
+Name: Parkson Leong
+TP Number: TP073924
+Email Address: TP073924@gmail.com
+Contact Number: 013-901-7331
+Programme Name: Bachelor Degree of Information System
+
+Name: Wilson Tan
+TP Number: TP071890
+Email Address: TP071890@gmail.com
+Contact Number: 019-231-0222
+Programme Name: Bachelor Degree of Cyber Security
+
+Name: Ben Ang Xuan
+TP Number: TP069069
+Email Address: TP069069@gmail.com
+Contact Number: 019-212-2112
+Programme Name: Bachelor Degree on Data Science
+
