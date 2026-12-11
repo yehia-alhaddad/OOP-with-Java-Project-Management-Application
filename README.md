@@ -1,6 +1,9 @@
-# Project Management Application (OOP with Java)
+# Project Management Desktop Application
 
-Object-Oriented Programming desktop application in Java for managing projects, developed for the Object-Oriented Development with Java module.
+An Object-Oriented Java desktop application for organizing, tracking, and managing projects and tasks.
 
-## Contents
-- `Assignment/` — Java source code and project files.
+## Project Structure
+- `Assignment/` — Java source files and object-oriented domain models
+
+## Tech Stack
+- Java (OOP)
