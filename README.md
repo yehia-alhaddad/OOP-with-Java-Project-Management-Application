@@ -1,4 +1,6 @@
-# OOP with Java — Project Management Application
+# Project Management Application (OOP with Java)
 
-* Developed a robust project management application using Java Swing UI with distinct dashboard hierarchies for Admins, Managers, Lecturers, and Students.
-* Applied core Object-Oriented Programming (OOP) principles to securely encapsulate presentation schedules, submissions, and structured feedback records.
+Object-Oriented Programming desktop application in Java for managing projects, developed for the Object-Oriented Development with Java module.
+
+## Contents
+- `Assignment/` — Java source code and project files.
